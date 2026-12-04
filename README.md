@@ -7,6 +7,7 @@ A cloud-based web search engine, built as the final school team project. It craw
 - Quiyet: https://github.com/quiyetbrul
 - Jia-Jia: https://github.com/zhus-on-first
 - Joanna: https://github.com/joannactw
+- Christina: https://github.com/christina003
 
 ## Features
 
