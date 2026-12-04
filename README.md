@@ -1,6 +1,6 @@
 # AskClippie
 
-A cloud-based web search engine, built as the final school team project. It crawls the web, indexes and ranks the pages, and serves results through a browser frontend. It was deployed on Amazon EC2.
+A cloud-based web search engine, built as the final school team project for CIS 5550 at the University of Pennsylvania. It crawls the web, indexes and ranks the pages, and serves results through a browser frontend. It was deployed on Amazon EC2.
 
 ## Team
 
