@@ -2,6 +2,12 @@
 
 A cloud-based web search engine, built as the final school project. It crawls the web, indexes and ranks the pages, and serves results through a browser frontend. It was deployed on Amazon EC2.
 
+## Team
+
+- Quiyet: https://github.com/quiyetbrul
+- Jia-Jia: https://github.com/zhus-on-first
+- Joanna: https://github.com/joannactw
+
 ## Features
 
 ### Search suggestions
